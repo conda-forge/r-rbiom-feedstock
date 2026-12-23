@@ -3,7 +3,7 @@
 
 package:
   name: r-rbiom
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7fc55e2267489a952e9d5fe06f79dbd4cdff202f9b3ebb4fe694c72f56d1a621
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
